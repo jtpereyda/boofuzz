@@ -10,6 +10,7 @@ Features
 Fixes
 ^^^^^
 - The minimum supported Python version is now 3.9.
+- Corrected the documentation of the `interface` argument of `RawL2SocketConnection`.
 
 v0.4.2
 ------
